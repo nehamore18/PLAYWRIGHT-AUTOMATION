@@ -64,6 +64,7 @@ test('client playwright test',async({page})=>
             break;
           }
        }
-     await page.pause();
+     const orderDeatils=await page.locator(".col-text").textContent();
+     expect (orderId.includes(orderDeatils)).toBeTruthy();
 });
 

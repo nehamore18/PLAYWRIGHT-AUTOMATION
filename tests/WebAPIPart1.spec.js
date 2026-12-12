@@ -43,7 +43,7 @@ test('client playwright testone',async({page})=>
 
 
     const productName="ZARA COAT 3";
-    await page.goto('https://rahulshettyacademy.com/client/');
+    await page.goto('https://rahulshettyacademy.com/client');
     
        await page.locator("button[routerlink*='myorders']").click();
        await page.locator("tbody").waitFor();
@@ -57,6 +57,7 @@ test('client playwright testone',async({page})=>
             break;
           }
        }
-     await page.pause();
+      const orderDeatils=await page.locator(".col-text").textContent();
+     expect (orderId.includes(orderDeatils)).toBeTruthy();
 });
 

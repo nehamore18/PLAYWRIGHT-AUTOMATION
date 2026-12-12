@@ -1,7 +1,7 @@
 const{test,expect}=require('@playwright/test');
 const BASE_URL="https://eventhub.rahulshettyacademy.com";
 
-const userName="moreneha1891@gmail.com"
+const userName="moreneha1891@gmail.com";
 const password="Harshada@123";
 
 

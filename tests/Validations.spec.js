@@ -1,6 +1,6 @@
 const {test,expect}= require('@playwright/test'); 
 
-test('More Validations',async ({page})=>
+test('@Web More Validations',async ({page})=>
 {
    await page.goto("https://rahulshettyacademy.com/AutomationPractice/");
   //await page.goto("https://google.com");
@@ -33,7 +33,7 @@ test('Screenshot Comparison',async ({page})=>
    await expect(page.locator("#displayed-text")).toBeHidden();
 });  
 
-test.only('Visual screenshot comparison',async({page})=>
+test('Visual screenshot comparison',async({page})=>
 {
   await page.goto("https://www.flightaware.com/");
   expect(await page.screenshot()).toMatchSnapshot('landing.png');

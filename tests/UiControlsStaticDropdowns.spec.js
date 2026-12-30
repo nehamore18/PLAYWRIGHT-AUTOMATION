@@ -1,6 +1,6 @@
 const {test,expect}= require('@playwright/test'); 
 
-test('Browser Context playwright test',async({browser})=>
+test('@Web Browser Context playwright test',async({browser})=>
 {
     const context= await browser.newContext();
     const page=await context.newPage();
